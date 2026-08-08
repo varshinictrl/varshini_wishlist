@@ -1,0 +1,627 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.intro-page {
+    min-height: 100vh;
+    background: #ff914d;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   MAIN BIRTHDAY CONTAINER
+   ========================= */
+
+.birthday {
+    position: relative;
+
+    width: 600px;
+    height: 500px;
+}
+
+
+/* =========================
+   HAPPY
+   ========================= */
+
+.happy {
+    position: absolute;
+
+    top: -20px;
+    left: 65px;
+
+    font-family: cursive;
+    font-size: 150px;
+    font-weight: bold;
+    font-style: italic;
+
+    color: white;
+
+    z-index: 2;
+
+    white-space: nowrap;
+}
+
+
+/* =========================
+   NUMBER CONTAINER
+   ========================= */
+
+.number-container {
+    position: absolute;
+
+    top: 125px;
+    left: 55px;
+
+    display: flex;
+    align-items: flex-start;
+
+    z-index: 1;
+}
+
+
+/* =========================
+   BIG 30
+   ========================= */
+
+.number {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 300px;
+    font-weight: 900;
+
+    line-height: 0.8;
+
+    color: white;
+
+    letter-spacing: -25px;
+}
+
+
+/* =========================
+   "th"
+   ========================= */
+
+.th {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 90px;
+    font-weight: bold;
+
+    color: white;
+
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+body {
+  background-color: #962748;
+}
+h1 { text-align: center;
+  color: #FFFFFF;
+}
+p {text-align: center;
+  color: #FFFFFF;
+}
+
+#surprise-text {
+    display: none;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+    margin: 10px 0;
+}
+
+/*div { 
+    display: grid;
+    place-items: center;
+    height: 600px;
+    border: none;
+}*/
+
+img {
+  width: 30%;
+  
+}
+
+.bday_cake{
+    width: 55%; 
+    max-width: 400px;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 600px;
+    position: relative;
+    width: 100%;
+}
+
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+
+.parents-button {
+    background-color: #bcaf3f;
+    border-radius: 12px;
+    border: 3px solid white;
+    width: 150px;
+    height: 40px;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.family-button {
+    background-color: #f995b5;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    width: 150px;
+    height: 40px;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.friends-button {
+    background-color: #FFBB75;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    width: 150px;
+    height: 40px;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cousins-button {
+    background-color: #D26259;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    width: 150px;
+    height: 40px;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-balloon {
+    position: absolute;
+    left: 20px;
+    top: 70px;
+
+}
+
+.right-balloon {
+    position: absolute;
+    right: 20px;
+    top: 70px;
+
+}
+
+#bursting_balloon {
+    display: block;
+    margin: 0 auto;
+    width: 25%;
+}
+
+body.parents-page{
+    background-color: #bcaf3f 
+}
+
+#opening_gift {
+    display: block;
+    width: 200px;
+    margin: 0 auto;
+}
+
+.gift1-button {
+    background-color: #962748;
+    border-radius: 12px;
+    border: 3px solid white;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.gift2-button {
+    background-color: #f995b5;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.gift3-button {
+    background-color: #FFBB75;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.gift4-button {
+    background-color: #D26259;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    width: 150px;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+    
+.next-button{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.left_party_popper {
+    position: absolute;
+    left: 20px;
+    bottom: 1px;
+
+}
+
+.confetti{
+    width: 500%; 
+    max-width: 400px;
+}
+
+body.talking-page{
+    background-color: #FFB49C
+}
+
+
+.one-button {
+    background-color: #962748;
+    border-radius: 12px;
+    border: 3px solid white;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.two-button {
+    background-color: #f995b5;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.three-button {
+    background-color: #FFBB75;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.four-button {
+    background-color: #D26259;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    width: 150px;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+body.knowme-page{
+    background-color: #A07E9A 
+}
+.know-me {
+    width: 500px;
+    text-align: center;
+    color: white;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#knowledge-slider {
+    width: 100%;
+    cursor: pointer;
+    color:white;
+}
+
+.slider-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 5px;
+    color: white;
+}
+
+#check-knowledge {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#knowledge-result {
+    font-size: 20px;
+    margin-top: 20px;
+    color:white;
+}
+
+body.date-page{
+    background-color: #A7C7E7 
+}
+
+#birthday-question {
+    text-align: center;
+    position: relative;
+    top: 100px; /* moves it DOWN */
+    z-index: 10;
+}
+
+#birthday-question button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#yes-btn {
+    background-color: pink;
+}
+
+#no-btn {
+    background-color: lightgray;
+}
+
+#response {
+    font-size: 20px;
+    margin-top: 20px;
+    color:white;
+    
+}
+
+#birthday-date {
+    position: fixed;
+    right: 20px;
+    top: 60%; /* change from 50% to 60% */
+    transform: translateY(-50%);
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    opacity: 0;
+    transition: all 0.5s ease;
+    z-index: 5;
+    white-space: nowrap;
+}
+
+#birthday-question h1 {
+    margin-bottom: 50px;
+}
+
+#birthday-question h3 {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+#birthday-question p {
+    font-size: 28px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#confetti {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+}   
+
+body.friends-page{
+    background-color: #BAA3E4
+}
+
+
+.o1-button {
+    background-color: #962748;
+    border-radius: 12px;
+    border: 3px solid white;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.o2-button {
+    background-color: #f995b5;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.o3-button {
+    background-color: #FFBB75;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.o4-button {
+    background-color: #D26259;
+    border-radius: 12px;
+    border: 3px solid #FFFFFF;
+    width: 150px;
+    color: white;
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 18px;
+    line-height: 1.2;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+    
+.next-button{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+body.cousins-page{
+    background-color: #97CDC5
+}
+
+body.family-page{
+    background-color: #FEA5CB 
+}
+
+.thanks{
+    width: 300%; 
+    max-width: 100px;
+    position: relative;
+    bottom: 50;
+}
+
+.flowers {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 550px;
+}
